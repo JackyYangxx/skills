@@ -1,0 +1,81 @@
+<div id="review-layer-ui">
+  <div id="review-toolbar" aria-label="批注与编辑工具栏">
+    <button type="button" data-action="annotate" id="review-annotate-btn">批注</button>
+    <span class="review-toolbar-sep"></span>
+    <button type="button" data-action="edit" id="review-edit-btn">编辑</button>
+    <span class="review-toolbar-sep"></span>
+    <button type="button" data-action="save" id="review-save-btn" title="保存（⌘S）">保存</button>
+    <span class="review-toolbar-sep"></span>
+    <div id="review-export-wrap">
+      <button type="button" data-action="export" id="review-export-btn">导出</button>
+      <div id="review-export-menu" hidden>
+        <button type="button" data-export="html">修改版 HTML</button>
+        <button type="button" data-export="changes">改动清单 Markdown</button>
+        <button type="button" data-export="annotations">批注 Markdown</button>
+      </div>
+    </div>
+    <span class="review-toolbar-sep"></span>
+    <button type="button" data-action="present" id="review-present-btn" title="全屏投影（Esc 退出）">投影</button>
+  </div>
+
+  <button type="button" id="review-exit-present" hidden title="退出投影（Esc）">退出投影</button>
+
+  <div id="review-editbar" hidden aria-label="编辑工具栏">
+    <span class="review-drag-handle" title="按住拖动工具栏">⠿</span>
+    <span class="review-edit-label">字号</span>
+    <button type="button" data-size="0.85">小</button>
+    <button type="button" data-size="1" class="is-on">中</button>
+    <button type="button" data-size="1.2">大</button>
+    <button type="button" data-size="1.4">特大</button>
+    <span class="review-edit-label">颜色</span>
+    <button type="button" class="review-swatch" data-color="#0a1f3d" title="靛蓝"></button>
+    <button type="button" class="review-swatch" data-color="#1d4ed8" title="强调蓝"></button>
+    <button type="button" class="review-swatch" data-color="#44546a" title="深灰"></button>
+    <button type="button" class="review-swatch" data-color="#8898aa" title="浅灰"></button>
+    <label class="review-custom-color" title="自定义颜色">+
+      <input type="color" id="review-custom-color" value="#0a1f3d" aria-label="自定义颜色">
+    </label>
+    <button type="button" data-action="bold" title="整块加粗">B</button>
+    <span class="review-toolbar-sep" style="background:rgba(255,255,255,.28)"></span>
+    <button type="button" data-action="reset-block">重置块</button>
+    <button type="button" data-action="done">完成</button>
+  </div>
+
+  <aside id="review-sidebar" aria-label="批注列表">
+    <header>
+      <h3>批注</h3>
+      <button type="button" data-action="close-sidebar" aria-label="关闭批注栏">×</button>
+    </header>
+    <div id="review-sidebar-actions">
+      <button type="button" data-action="page-note">整页批注</button>
+    </div>
+    <div id="review-anno-list"></div>
+    <footer>
+      <button type="button" data-action="export-annotations">导出批注</button>
+      <button type="button" data-action="reset-page">重置本页</button>
+      <button type="button" data-action="reset-all">重置全部</button>
+    </footer>
+  </aside>
+
+  <div id="review-popover" hidden>
+    <div class="review-pop-title">划词批注</div>
+    <textarea id="review-pop-text" placeholder="写修改意见，例如：这句话改成…… / 字号大一点"></textarea>
+    <div class="review-pop-actions">
+      <button type="button" data-action="cancel-anno">取消</button>
+      <button type="button" class="review-primary" data-action="save-anno" title="保存（⌘S）">保存</button>
+    </div>
+  </div>
+
+  <div id="review-modal" hidden>
+    <div class="review-modal-card">
+      <h3 id="review-modal-title">整页批注</h3>
+      <textarea id="review-modal-text" placeholder="对这一页的整体意见"></textarea>
+      <div class="review-modal-actions">
+        <button type="button" data-action="cancel-modal">取消</button>
+        <button type="button" class="review-primary" data-action="save-modal" title="保存（⌘S）">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="review-toast" role="status"></div>
+</div>

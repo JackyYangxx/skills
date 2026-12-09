@@ -40,8 +40,7 @@
         "./skills/web-artifacts-builder",
         "./skills/webapp-testing"
       ]
-    }
-    ,
+    },
     {
       "name": "claude-api",
       "description": "Claude API and SDK documentation skill for building LLM-powered applications",
@@ -49,6 +48,15 @@
       "strict": false,
       "skills": [
         "./skills/claude-api"
+      ]
+    },
+    {
+      "name": "html-ppt-review",
+      "description": "Add annotations, inline editing, and fullscreen presentation to static HTML presentations.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/html-ppt-review"
       ]
     }
   ]
