@@ -1,0 +1,17 @@
+{
+  "skill_name": "html-ppt-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我刚用 html-ppt 生成了一个 5 页的 deck（/tmp/demo/deck.html），明天要拿去评审。帮我在页面上加批注、直接改字和全屏投影，我改完刷新最好还在。",
+      "expected_output": "Injects the review layer into the deck, serves it, and explains how to annotate, edit, save, and present.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "这个 HTML PPT 现在改字很麻烦，每次都要回去改源码。能不能在页面上划词批注、点文字直接改字号和颜色，再有个播放按钮？",
+      "expected_output": "Recognises the deck-review use case, injects the layer without duplicating an existing one, and verifies the controls.",
+      "files": []
+    }
+  ]
+}
